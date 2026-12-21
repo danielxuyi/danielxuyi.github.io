@@ -592,16 +592,6 @@ section.block {
 /* ============================================================
    Roles & Affiliations (index)
    ============================================================ */
-.roles-grid {
-  display: grid;
-  grid-template-columns: 1fr 200px;
-  gap: var(--sp-lg);
-  align-items: start;
-}
-@media (max-width: 760px) {
-  .roles-grid { grid-template-columns: 1fr; }
-  .profile-photo { max-width: 220px; height: 150px; }
-}
 
 .roles-compact {
   list-style: none;
@@ -624,24 +614,6 @@ section.block {
   color: var(--ink);
 }
 
-.profile-photo {
-  margin: 0;
-  border: 1px solid var(--hairline);
-  overflow: hidden;
-  align-self: stretch;
-  position: relative;
-  min-height: 120px;
-}
-/* photo fills exactly the height of the roles list beside it */
-.profile-photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 30%;
-  display: block;
-}
 
 .research-statement {
   margin: var(--sp-xl) 0 0;
