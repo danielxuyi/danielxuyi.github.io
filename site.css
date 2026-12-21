@@ -610,10 +610,10 @@ section.block {
   font-family: var(--f-sans);
   font-size: var(--t-sm-ui);
   color: var(--ink-soft);
-  line-height: 1.4;
+  line-height: 1.5;
 }
 .roles-compact li {
-  padding: 5px 0;
+  padding: var(--sp-md) 0;
   border-top: 1px solid var(--hairline);
 }
 .roles-compact li:first-child { border-top: 0; padding-top: 0; }
