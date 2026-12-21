@@ -608,7 +608,7 @@ section.block {
   margin: 0;
   padding: 0;
   font-family: var(--f-sans);
-  font-size: 0.78rem;
+  font-size: var(--t-sm-ui);
   color: var(--ink-soft);
   line-height: 1.4;
 }
